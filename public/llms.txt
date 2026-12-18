@@ -1,6 +1,6 @@
 # Dinametra Crypto Market Dashboard
 
-Canonical URL: https://dinametra-dashboard.netlify.app/
+Canonical URL: https://dinametra-crypto-dashboard.vercel.app/
 Language: Spanish
 Project type: Front-end technical cryptocurrency market dashboard
 

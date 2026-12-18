@@ -87,7 +87,7 @@ describe('App', () => {
     expect(description?.content).toBe(
       'Dashboard interactivo para explorar precios, volumen, capitalización e histórico del mercado de criptomonedas con datos públicos de CoinGecko.'
     );
-    expect(canonical?.href).toBe('https://dinametra-dashboard.netlify.app/');
+    expect(canonical?.href).toBe('https://dinametra-crypto-dashboard.vercel.app/');
   });
 
   it('should load dashboard data on init', () => {

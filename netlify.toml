@@ -1,8 +1,11 @@
+# El sitio se mudó a Vercel. Netlify solo responde con redirecciones 301 al dominio nuevo
+# para conservar enlaces e indexación; el build se omite (no hace falta compilar para redirigir).
 [build]
-  command = "npm run build"
-  publish = "dist/dinametra-crypto-dashboard/browser"
+  command = "mkdir -p netlify-redirect && echo 'Movido a https://dinametra-crypto-dashboard.vercel.app/' > netlify-redirect/index.html"
+  publish = "netlify-redirect"
 
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "https://dinametra-crypto-dashboard.vercel.app/:splat"
+  status = 301
+  force = true

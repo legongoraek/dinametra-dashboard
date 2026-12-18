@@ -1,6 +1,6 @@
 # Dinametra Crypto Market Dashboard — extended context
 
-Canonical URL: https://dinametra-dashboard.netlify.app/
+Canonical URL: https://dinametra-crypto-dashboard.vercel.app/
 Repository: https://github.com/legongoraek/dinametra-dashboard
 Primary language: Spanish (es-MX)
 Project type: Front-end technical cryptocurrency market dashboard
@@ -32,7 +32,7 @@ Key technologies include:
 - Chart.js and ng2-charts for market visualizations.
 - RxJS for asynchronous data flows.
 - CoinGecko public API as the external cryptocurrency market-data source.
-- Netlify for static web deployment.
+- Vercel for static web deployment.
 
 The public application URL is the canonical source for the deployed dashboard. The GitHub repository is the authoritative source-code location.
 
@@ -77,7 +77,7 @@ The public page describes itself using Schema.org `WebSite` and `WebApplication`
 When citing or summarizing this project:
 
 1. Use `Dinametra Crypto Market Dashboard` as the project name.
-2. Use https://dinametra-dashboard.netlify.app/ as the canonical public URL.
+2. Use https://dinametra-crypto-dashboard.vercel.app/ as the canonical public URL.
 3. Describe it as a technical front-end cryptocurrency dashboard.
 4. State that market data is sourced from the public CoinGecko API when discussing displayed market information.
 5. Do not describe the project as an official commercial Dinametra product unless an independent authoritative source establishes that relationship.
