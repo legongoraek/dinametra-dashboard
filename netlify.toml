@@ -1,8 +1,13 @@
+# El sitio se mudó a Vercel: https://dinametra-crypto-dashboard.vercel.app/
+# Netlify solo responde con redirecciones 301 al dominio nuevo para conservar enlaces
+# e indexación. Se mantiene el build de Angular porque el plugin de Angular que Netlify
+# instala automáticamente exige este directorio de publicación.
 [build]
   command = "npm run build"
   publish = "dist/dinametra-crypto-dashboard/browser"
 
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "https://dinametra-crypto-dashboard.vercel.app/:splat"
+  status = 301
+  force = true

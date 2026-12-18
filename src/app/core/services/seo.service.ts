@@ -8,7 +8,7 @@ export const SEO_TITLE =
 export const SEO_DESCRIPTION =
   'Dashboard interactivo para explorar precios, volumen, capitalización e histórico del mercado de criptomonedas con datos públicos de CoinGecko.';
 
-export const SEO_CANONICAL_URL = 'https://dinametra-dashboard.netlify.app/';
+export const SEO_CANONICAL_URL = 'https://dinametra-crypto-dashboard.vercel.app/';
 
 @Injectable({ providedIn: 'root' })
 export class SeoService {

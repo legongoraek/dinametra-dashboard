@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 
-const canonical = 'https://dinametra-dashboard.netlify.app/';
+const canonical = 'https://dinametra-crypto-dashboard.vercel.app/';
 const imageUrl = `${canonical}og-image.png`;
 const index = readFileSync('src/index.html', 'utf8');
 const robots = readFileSync('public/robots.txt', 'utf8');
