@@ -103,6 +103,33 @@
             }
           ],
           "citation": "https://www.coingecko.com/"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dinametra-crypto-dashboard.vercel.app/#faq",
+          "inLanguage": "es-MX",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué es Dinametra Crypto Market Dashboard?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Es un proyecto técnico de front-end que muestra el mercado de criptomonedas: resumen de la moneda elegida, histórico de precio, comparación de volumen y una tabla paginada de las principales criptomonedas. No es un producto comercial oficial de Dinametra." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿De dónde salen los datos?",
+              "acceptedAnswer": { "@type": "Answer", "text": "De la API pública de CoinGecko, consultada desde el navegador. El proyecto no tiene relación con CoinGecko. Si la API falla o limita las peticiones, la app reintenta y muestra un estado de error con opción de volver a cargar." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué divisas y rangos de tiempo admite?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Precios en dólares estadounidenses (USD), pesos mexicanos (MXN) y euros (EUR). El histórico se puede ver de las últimas 24 horas o de los últimos 7, 14, 30 o 90 días, y la tabla se ordena por capitalización o por volumen." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Con qué tecnología está hecho?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Con Angular 21, TypeScript y RxJS, y gráficas de Chart.js mediante ng2-charts. Las respuestas de la API se guardan en caché durante la sesión para no repetir peticiones, y el sitio se publica en Vercel." }
+            }
+          ]
         }
       ]
     }
