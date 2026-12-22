@@ -35,7 +35,7 @@
   font-size: clamp(2rem, 5vw, 4rem);
   line-height: 1;
   letter-spacing: -0.05em;
-  color: #1877f2;
+  color: #1467d8;
 }
 
 .dashboard-header p {
@@ -83,7 +83,7 @@
   justify-content: space-between;
   gap: 16px;
   padding: 4px 4px 0;
-  color: #8a8d91;
+  color: #6b6e72;
   font-size: 0.85rem;
 }
 
@@ -105,26 +105,26 @@
 }
 
 :host ::ng-deep .p-button {
-  background: #1877f2;
-  border-color: #1877f2;
+  background: #1467d8;
+  border-color: #1467d8;
   color: #ffffff;
 }
 
 :host ::ng-deep .p-button:hover {
-  background: #166fe5;
-  border-color: #166fe5;
+  background: #0f5fcc;
+  border-color: #0f5fcc;
 }
 
 :host ::ng-deep .p-button-outlined {
   background: transparent;
-  border-color: #1877f2;
-  color: #1877f2;
+  border-color: #1467d8;
+  color: #1467d8;
 }
 
 :host ::ng-deep .p-button-outlined:hover {
   background: rgba(24, 119, 242, 0.08);
-  border-color: #166fe5;
-  color: #166fe5;
+  border-color: #0f5fcc;
+  color: #0f5fcc;
 }
 
 :host ::ng-deep .p-button .pi-circle-fill {
@@ -167,7 +167,7 @@
 }
 
 .empty-state i {
-  color: #1877f2;
+  color: #1467d8;
   font-size: 2.5rem;
 }
 
@@ -311,7 +311,7 @@
 :host ::ng-deep .p-select-option:hover,
 :host ::ng-deep .p-select-option.p-focus {
   background: #e7f3ff;
-  color: #1877f2;
+  color: #1467d8;
 }
 
 .sr-only,
@@ -332,6 +332,6 @@
 :host ::ng-deep input:focus-visible,
 :host ::ng-deep .p-select:focus-visible,
 :host ::ng-deep .p-select:not(.p-disabled).p-focus {
-  outline: 3px solid #1877f2;
+  outline: 3px solid #1467d8;
   outline-offset: 3px;
 }
