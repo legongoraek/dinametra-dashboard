@@ -46,7 +46,7 @@
 }
 
 :host ::ng-deep .p-datatable-tbody > tr {
-  background: rgba(15, 23, 42, 0.52);
+  background: rgba(15, 23, 42, 0.92);
   color: #e5e7eb;
 }
 
@@ -56,11 +56,11 @@
 }
 
 :host ::ng-deep .p-datatable-tbody > tr:hover {
-  background: rgba(30, 41, 59, 0.74);
+  background: rgba(30, 41, 59, 0.94);
 }
 
 :host ::ng-deep .p-paginator {
-  background: rgba(15, 23, 42, 0.76);
+  background: rgba(15, 23, 42, 0.92);
   border-color: rgba(148, 163, 184, 0.14);
   color: #cbd5e1;
 }
