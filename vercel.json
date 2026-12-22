@@ -1,5 +1,14 @@
 {
-  "framework": null,
   "buildCommand": "npm run build",
-  "outputDirectory": "dist/dinametra-crypto-dashboard/browser"
+  "outputDirectory": "dist/dinametra-crypto-dashboard/browser",
+  "routes": [
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "status": 404,
+      "dest": "/404.html"
+    }
+  ]
 }
